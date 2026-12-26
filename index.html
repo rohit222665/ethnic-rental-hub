@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rent beautiful ethnic wear for weddings, festivals and special occasions at Ethnic Rental Hub, Gautampura.">
+  <title>Ethnic Rental Hub | Dress beautifully, rent smartly</title>
+  <style>
+    :root{--ink:#2e2026;--wine:#702b43;--rose:#f7e9e8;--gold:#bd9361;--cream:#fffaf5;--muted:#75666b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream)}
+    a{color:inherit;text-decoration:none}.topbar{background:var(--wine);color:#fff;text-align:center;padding:9px 14px;font:12px Arial,sans-serif;letter-spacing:.08em}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 6%;background:#fffaf5;position:sticky;top:0;z-index:5;border-bottom:1px solid #eee2dc}
+    .brand{font-size:22px;font-weight:bold;letter-spacing:.02em}.brand span{display:block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.25em;margin-top:4px}
+    nav{display:flex;gap:25px;font:13px Arial,sans-serif;color:#57464c}nav a:hover{color:var(--wine)}
+    .navbtn,.btn{display:inline-block;background:var(--wine);color:#fff;padding:13px 20px;border-radius:2px;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--wine);cursor:pointer}
+    .navbtn:hover,.btn:hover{background:#512033}.hero{display:grid;grid-template-columns:1fr 1fr;min-height:560px;background:var(--rose)}
+    .hero-copy{padding:90px 8% 70px 12%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+    h1{font-size:clamp(42px,5vw,68px);line-height:1.06;font-weight:normal;margin:18px 0}
+    .hero-copy p{font:15px/1.8 Arial,sans-serif;color:#6d5b61;max-width:440px;margin:0 0 28px}
+    .hero-image{min-height:480px;background:linear-gradient(0deg,rgba(30,10,18,.08),rgba(30,10,18,.02)),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1400&q=85') center 35%/cover}
+    .section{padding:75px 7%}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:36px;font-weight:normal;margin:10px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted)}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.category{position:relative;min-height:340px;overflow:hidden;background:#eadbd6}
+    .category img{width:100%;height:340px;object-fit:cover;display:block;transition:transform .5s}.category:hover img{transform:scale(1.04)}
+    .category-label{position:absolute;bottom:0;left:0;right:0;padding:45px 20px 20px;color:#fff;background:linear-gradient(transparent,rgba(30,10,18,.75))}
+    .category-label h3{font-size:25px;font-weight:normal;margin:0 0 5px}.category-label span{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+    .how{background:#f5eeea}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}.step{padding:25px 18px}.number{color:var(--gold);font-size:34px}.step h3{font-size:21px;font-weight:normal}.step p{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+    .booking{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}.booking-copy h2{font-size:38px;font-weight:normal;margin:12px 0}.booking-copy p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}
+    form{background:#fff;padding:28px;border:1px solid #eee2dc;display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font:12px Arial,sans-serif;color:#5d4b51;display:block}input,select,textarea{width:100%;margin-top:7px;padding:13px;border:1px solid #e3d5d1;background:#fffaf8;font:13px Arial,sans-serif;color:var(--ink);border-radius:0}textarea{min-height:90px;resize:vertical}.full{grid-column:1/-1}.form-actions{display:flex;gap:10px;flex-wrap:wrap}.btn.secondary{background:#fff;color:var(--wine)}.note{font:11px/1.5 Arial,sans-serif;color:#8a777e}
+    footer{background:#2e2026;color:#fff;padding:38px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{font:12px/1.7 Arial,sans-serif;color:#d8c9ce;margin:8px 0}.footer-brand{font-size:22px}
+    @media(max-width:800px){header{padding:16px 5%;flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:16px;flex-wrap:wrap}.navbtn{padding:10px 13px}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 8%}.hero-image{min-height:390px}.categories{grid-template-columns:1fr 1fr}.booking{grid-template-columns:1fr}.section{padding:55px 6%}}
+    @media(max-width:520px){.categories,.steps{grid-template-columns:1fr}.category,.category img{height:300px;min-height:300px}form{grid-template-columns:1fr;padding:20px}.full{grid-column:auto}.brand{font-size:19px}.hero-image{min-height:320px}footer{display:block}}
+  </style>
+</head>
+<body>
+  <div class="topbar">ETHNIC ELEGANCE, WITHOUT THE BIG SPEND · GAUTAMPURA</div>
+  <header>
+    <a class="brand" href="#">ETHNIC RENTAL HUB<span>RENT · REUSE · REJOICE</span></a>
+    <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#how">How it works</a><a href="#booking">Book now</a></nav>
+    <a class="navbtn" href="#booking">Enquire now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">A little luxury for every occasion</div>
+        <h1>Wear the moment.<br><i>Not the price.</i></h1>
+        <p>Discover beautiful ethnic outfits for weddings, festivals and celebrations. Find your special look with Ethnic Rental Hub in Gautampura.</p>
+        <a class="btn" href="#collection">Explore collection</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Elegant Indian ethnic fashion"></div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-head"><div class="eyebrow">Find your occasion look</div><h2>Our Collection</h2><p>Curated ethnic styles for your most memorable days.</p></div>
+      <div class="categories">
+        <a class="category" href="#booking"><img src="https://images.unsplash.com/photo-1583391733958-6c78276477e8?auto=format&fit=crop&w=900&q=80" alt="Traditional Indian outfit"><div class="category-label"><h3>Wedding Wear</h3><span>Make every celebration special</span></div></a>
+        <a class="category" href="#booking"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80" alt="Indian festive ethnic fashion"><div class="category-label"><h3>Festive Looks</h3><span>Celebrate in style</span></div></a>
+        <a class="category" href="#booking"><img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=80" alt="Elegant traditional attire"><div class="category-label"><h3>Party & Occasion</h3><span>For moments worth dressing up</span></div></a>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="section-head"><div class="eyebrow">Simple, thoughtful, convenient</div><h2>How Renting Works</h2></div>
+      <div class="steps">
+        <div class="step"><div class="number">01</div><h3>Choose your outfit</h3><p>Browse the collection and tell us which style you love.</p></div>
+        <div class="step"><div class="number">02</div><h3>Send your enquiry</h3><p>Share your event date and preferred size through the form or WhatsApp.</p></div>
+        <div class="step"><div class="number">03</div><h3>Confirm your booking</h3><p>We'll contact you to confirm availability, rental charges and pickup details.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="booking">
+        <div class="booking-copy"><div class="eyebrow">Let's find your perfect look</div><h2>Ready to rent?</h2><p>Send us your outfit preference, size and event date. We will get back to you with availability and rental details.</p><p><b>Location:</b> Gautampura, Madhya Pradesh</p><p class="note">Booking is confirmed only after availability and rental terms are discussed with our team.</p></div>
+        <form id="bookingForm">
+          <label>Your name<input id="customerName" required placeholder="Enter your name"></label>
+          <label>Mobile number<input id="mobile" required inputmode="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Your phone number"></label>
+          <label>Outfit category<select id="category"><option>Wedding Wear</option><option>Festive Wear</option><option>Party Wear</option><option>Other</option></select></label>
+          <label>Event date<input id="eventDate" type="date" required></label>
+          <label>Size<input id="size" placeholder="e.g. S, M, L, XL"></label>
+          <label>Preferred outfit / budget<input id="outfit" placeholder="Tell us what you need"></label>
+          <label class="full">Additional details<textarea id="details" placeholder="Any colour, design or other requirement?"></textarea></label>
+          <div class="full form-actions"><button class="btn" type="submit">Send booking enquiry</button><button class="btn secondary" type="button" id="whatsappBtn">Book on WhatsApp</button></div>
+          <div class="full note" id="formMessage">WhatsApp booking will be activated once your business WhatsApp number is added.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><div class="footer-brand">Ethnic Rental Hub</div><p>Ethnic style for every special moment.</p></div>
+    <div><b>Visit us</b><p>Gautampura, Madhya Pradesh<br>Phone / WhatsApp: To be added</p></div>
+    <div><p>© <span id="year"></span> Ethnic Rental Hub. All rights reserved.</p></div>
+  </footer>
+
+  <script>
+    // Add your WhatsApp number with country code, without + or spaces, when ready.
+    const WHATSAPP_NUMBER = "";
+    const $ = id => document.getElementById(id);
+    $("year").textContent = new Date().getFullYear();
+    function bookingText(){
+      return `Hello Ethnic Rental Hub! I want to enquire about renting an outfit.%0AName: ${encodeURIComponent($("customerName").value)}%0AMobile: ${encodeURIComponent($("mobile").value)}%0ACategory: ${encodeURIComponent($("category").value)}%0AEvent date: ${encodeURIComponent($("eventDate").value)}%0ASize: ${encodeURIComponent($("size").value)}%0AOutfit/budget: ${encodeURIComponent($("outfit").value)}%0ADetails: ${encodeURIComponent($("details").value)}`;
+    }
+    $("bookingForm").addEventListener("submit", e => {
+      e.preventDefault();
+      if(!WHATSAPP_NUMBER){$("formMessage").textContent="Your enquiry form is ready. Add your WhatsApp number in the code to receive enquiries directly. Until then, this demo does not send or store submissions.";return;}
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${bookingText()}`,"_blank");
+    });
+    $("whatsappBtn").addEventListener("click", () => {
+      if(!WHATSAPP_NUMBER){$("formMessage").textContent="WhatsApp is not connected yet. Add your business WhatsApp number in the code first.";return;}
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${bookingText()}`,"_blank");
+    });
+  </script>
+</body>
+</html>
